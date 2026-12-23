@@ -116,3 +116,11 @@
   instructions: alert-level-unknown-instructions
   selectable: false
   color: Gray
+- sierra:
+  announcement: alert-level-sierra-announcement
+  selectable: false
+  sound: /Audio/Misc/sierra.ogg
+  disableSelection: true
+  color: PaleTurquoise
+  mergencyLightColor: PaleTurquoise
+  forceEnableEmergencyLights: true
