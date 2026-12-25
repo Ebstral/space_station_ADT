@@ -119,11 +119,19 @@
   instructions: alert-level-unknown-instructions
   selectable: false
   color: Gray
-- sierra:
+
+- type: alertLevel
+  id: sierra
   announcement: alert-level-sierra-announcement
+  instructions: alert-level-sierra-instructions
   selectable: false
-  sound: /Audio/Misc/sierra.ogg
+  sound:
+    path: /Audio/Ebstral/Announcements/sierra.ogg
+    params:
+      volume: -1
   disableSelection: true
   color: PaleTurquoise
-  mergencyLightColor: PaleTurquoise
+  emergencyLightColor: PaleTurquoise
   forceEnableEmergencyLights: true
+  shuttleTime: 999999999
+  
