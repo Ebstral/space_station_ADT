@@ -122,6 +122,7 @@
 
 - type: alertLevel
   id: sierra
+  name: alert-level-sierra
   announcement: alert-level-sierra-announcement
   instructions: alert-level-sierra-instructions
   selectable: false
